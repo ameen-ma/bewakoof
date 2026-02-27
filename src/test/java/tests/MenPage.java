@@ -1,17 +1,22 @@
 package tests;
 
 import org.testng.annotations.Test;
+import pageObjects.ProductListingPageMen;
 import testObjects.BaseTest;
 
 public class MenPage extends BaseTest {
 
     @Test
-    public void redirectMen(){
+    public void redirectMen() throws InterruptedException {
 
 
         homePage.goTo();
-        homePage.menPage();
+        ProductListingPageMen productListingPageMen =homePage.menPage();
+
+        productListingPageMen.firstProduct();
 
 
 }
+
+
 }
